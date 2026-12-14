@@ -4,7 +4,7 @@ import cv2
 import time
      
 model = YOLO("yolo11n.pt")
-confidence_threshold = 0.7
+confidence_threshold = 0.3
 selected_object = "chair"
      
 camera = Picamera2()
